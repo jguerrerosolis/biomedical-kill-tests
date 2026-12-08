@@ -46,8 +46,6 @@ Baseline-relative mode, 1 % noise: fraction of B states separated (d > 3) and 5t
 
 ## Known limitations
 
-Added on 2026-12-08 after a re-analysis of the stored results of the main run. The verdict does not change, but the 94.7 % should be read as an upper bound, not as "almost passed".
-
 - **The unit is the patient.** The 32 confused withdrawals come from 5 of the 60 simulated patients (9, 9, 8, 4 and 2 states). Treating the 600 states as independent gives 92.6 to 96.2 %; the patient bootstrap gives 89 to 99 %. With this sample the test cannot tell 95 % from 90 %.
 - **The sampled minimum has not converged.** Using 10, 20, 30 and 40 A' states per patient, B1 gives 97.4, 95.9, 95.4 and 94.7 %. It keeps falling as more states are added. The docstring of `phase2_identifiability.py` promises a local refinement for cases with d < 6, but it was never written. In the audit, a local search on 12 B1 cases with 3 < d < 8 cut the distance by 25 to 60 %, which would put B1 near 93 %.
 - **The depot geometry is outside the documented ranges.** The spindle depots used a radial semi-axis of 1 to 6 mm, while the parameter notes gave 5 to 12 mm, and the disk geometry had no source. All confused withdrawals are spindles of 0.15 to 1.4 mL, against boluses of 20 to 40 mL. Correcting this would raise the separation. It is the only known limitation that would.
