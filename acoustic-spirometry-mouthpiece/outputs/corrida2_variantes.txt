@@ -1,0 +1,4 @@
+fuente en el medio, flujómetro 0-1.5e5 | fuga10 AUC=0.67 sens@esp90=0.26 | fuga20 AUC=0.75 sens@esp90=0.41 | cerrada AUC=0.99 sens@esp90=0.99
+fuente junto a la boca, 0-1.5e5        | fuga10 AUC=0.79 sens@esp90=0.43 | fuga20 AUC=0.94 sens@esp90=0.83 | cerrada AUC=0.95 sens@esp90=0.84
+fuente junto a la boca, extremo casi cerrado | fuga10 AUC=0.89 sens@esp90=0.68 | fuga20 AUC=0.99 sens@esp90=0.97 | cerrada AUC=0.93 sens@esp90=0.81
+fuente junto al flujómetro, extremo casi cerrado | fuga10 AUC=0.91 sens@esp90=0.71 | fuga20 AUC=0.99 sens@esp90=0.98 | cerrada AUC=0.99 sens@esp90=0.97

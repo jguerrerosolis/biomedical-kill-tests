@@ -1,0 +1,8 @@
+E del bebé: mediana 1.89 g/h (P10-P90 0.85-3.92); ventilación Q·Δc mediana 29.0 g/h; señal/ventilación mediana 6.5 %
+error mediano 1.02 g/h = 25 mL/kg/día
+|error| <= 20 mL/kg/día: 41.2 %  | <= 40: 68.4 %  | <= 20 con HR <= 60 %: 47.1 %
+Decisión literal: ABANDONAR
+Informativo: errores de sensor x0.5: <= 20 mL/kg/día en 68.8 %
+Informativo: errores de sensor x0.25: <= 20 mL/kg/día en 91.0 %
+Informativo: errores de sensor x0.1: <= 20 mL/kg/día en 99.7 %
+Informativo: errores de sensor x0.05: <= 20 mL/kg/día en 100.0 %

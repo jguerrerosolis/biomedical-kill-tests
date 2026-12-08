@@ -1,0 +1,16 @@
+L máxima (mg/mL): p5 1.4, mediana 14.8, p95 69.8
+Fracción con L > 10 mg/mL: 0.61
+  conversión 1-10 min: fracción > 10 = 0.99; L mediana 26.5
+  conversión 10-60 min: fracción > 10 = 0.64; L mediana 13.0
+  conversión 60-360 min: fracción > 10 = 0.09; L mediana 3.2
+  dilución osmótica 1-3: fracción > 10 = 0.78
+  dilución osmótica 3-6: fracción > 10 = 0.58
+  dilución osmótica 6-8.1: fracción > 10 = 0.47
+Volumen intersticial con L > 10 (mediana, cuando ocurre): 0.156 mL; correlación con el caudal: 0.46
+Decisión literal: SIGUE
+global >5.8: 0.72
+1 10 >10: 0.99  >5.8: 1.0
+10 30 >10: 0.78  >5.8: 0.96
+30 60 >10: 0.41  >5.8: 0.69
+60 120 >10: 0.17  >5.8: 0.4
+120 360 >10: 0.04  >5.8: 0.12

@@ -1,0 +1,51 @@
+Confusión global (equiespaciado): 60 pacientes, 40 estados A' y 10 por clase B; 1076 s
+Ruido 1 %:
+B1   n= 600 | relativo: d>3 en  94.5 %, P5 =    2.6, mín =   0.28 | absoluto: d>3 en  66.8 %, P5 =    1.0
+B1c  n= 180 | relativo: d>3 en  92.2 %, P5 =    1.9, mín =   0.59 | absoluto: d>3 en  58.9 %, P5 =    0.9
+B2   n= 600 | relativo: d>3 en  98.7 %, P5 =    7.7, mín =   0.20 | absoluto: d>3 en  77.3 %, P5 =    1.2
+B3   n= 600 | relativo: d>3 en  97.3 %, P5 =    4.1, mín =   0.31 | absoluto: d>3 en  74.0 %, P5 =    1.1
+Ruido 0.5 %:
+B1   n= 600 | relativo: d>3 en  97.2 %, P5 =    5.2, mín =   0.57 | absoluto: d>3 en  89.8 %, P5 =    1.9
+B1c  n= 180 | relativo: d>3 en  97.2 %, P5 =    3.9, mín =   1.19 | absoluto: d>3 en  85.6 %, P5 =    1.9
+B2   n= 600 | relativo: d>3 en  99.5 %, P5 =   15.4, mín =   0.39 | absoluto: d>3 en  91.7 %, P5 =    2.3
+B3   n= 600 | relativo: d>3 en  99.2 %, P5 =    8.2, mín =   0.61 | absoluto: d>3 en  90.8 %, P5 =    2.1
+Ruido 2 %:
+B1   n= 600 | relativo: d>3 en  89.2 %, P5 =    1.3, mín =   0.14 | absoluto: d>3 en  30.8 %, P5 =    0.5
+B1c  n= 180 | relativo: d>3 en  87.8 %, P5 =    1.0, mín =   0.30 | absoluto: d>3 en  26.1 %, P5 =    0.5
+B2   n= 600 | relativo: d>3 en  97.0 %, P5 =    3.8, mín =   0.10 | absoluto: d>3 en  44.8 %, P5 =    0.6
+B3   n= 600 | relativo: d>3 en  90.3 %, P5 =    2.1, mín =   0.15 | absoluto: d>3 en  39.5 %, P5 =    0.5
+Ruido 5 %:
+B1   n= 600 | relativo: d>3 en  84.0 %, P5 =    0.5, mín =   0.06 | absoluto: d>3 en   6.5 %, P5 =    0.2
+B1c  n= 180 | relativo: d>3 en  82.8 %, P5 =    0.4, mín =   0.12 | absoluto: d>3 en   3.9 %, P5 =    0.2
+B2   n= 600 | relativo: d>3 en  84.7 %, P5 =    1.5, mín =   0.04 | absoluto: d>3 en   9.0 %, P5 =    0.2
+B3   n= 600 | relativo: d>3 en  70.2 %, P5 =    0.8, mín =   0.06 | absoluto: d>3 en   8.0 %, P5 =    0.2
+Ruido 1 %, rho0 = 0.05:
+B1   n= 600 | relativo: d>3 en  94.5 %, P5 =    2.6, mín =   0.29 | absoluto: d>3 en  66.8 %, P5 =    1.0
+B1c  n= 180 | relativo: d>3 en  92.2 %, P5 =    1.9, mín =   0.59 | absoluto: d>3 en  58.9 %, P5 =    0.9
+B2   n= 600 | relativo: d>3 en  98.7 %, P5 =    7.8, mín =   0.20 | absoluto: d>3 en  77.5 %, P5 =    1.2
+B3   n= 600 | relativo: d>3 en  97.3 %, P5 =    4.1, mín =   0.31 | absoluto: d>3 en  74.0 %, P5 =    1.1
+Ruido 1 %, rho0 = 0.5:
+B1   n= 600 | relativo: d>3 en  94.2 %, P5 =    2.6, mín =   0.28 | absoluto: d>3 en  66.2 %, P5 =    0.9
+B1c  n= 180 | relativo: d>3 en  92.2 %, P5 =    1.9, mín =   0.59 | absoluto: d>3 en  57.2 %, P5 =    0.9
+B2   n= 600 | relativo: d>3 en  98.7 %, P5 =    7.6, mín =   0.19 | absoluto: d>3 en  76.3 %, P5 =    1.1
+B3   n= 600 | relativo: d>3 en  97.3 %, P5 =    4.1, mín =   0.30 | absoluto: d>3 en  73.8 %, P5 =    1.0
+Solo fat (30 pacientes), ruido 1 %:
+B1   n= 300 | relativo: d>3 en  98.7 %, P5 =    6.4, mín =   0.84 | absoluto: d>3 en  92.7 %, P5 =    2.5
+B1c  n=  90 | relativo: d>3 en  95.6 %, P5 =    3.7, mín =   0.59 | absoluto: d>3 en  80.0 %, P5 =    1.3
+B2   n= 300 | relativo: d>3 en  99.7 %, P5 =    8.3, mín =   2.25 | absoluto: d>3 en  91.3 %, P5 =    2.5
+B3   n= 300 | relativo: d>3 en  97.7 %, P5 =    4.8, mín =   0.31 | absoluto: d>3 en  88.3 %, P5 =    1.8
+Solo muscle (30 pacientes), ruido 1 %:
+B1   n= 300 | relativo: d>3 en  90.3 %, P5 =    1.5, mín =   0.28 | absoluto: d>3 en  64.0 %, P5 =    0.8
+B1c  n=  90 | relativo: d>3 en  88.9 %, P5 =    1.7, mín =   0.69 | absoluto: d>3 en  54.4 %, P5 =    1.0
+B2   n= 300 | relativo: d>3 en  97.7 %, P5 =    7.5, mín =   0.20 | absoluto: d>3 en  78.7 %, P5 =    1.1
+B3   n= 300 | relativo: d>3 en  97.0 %, P5 =    4.0, mín =   0.56 | absoluto: d>3 en  75.3 %, P5 =    1.1
+Solo disk (30 pacientes), ruido 1 %:
+B1   n= 300 | relativo: d>3 en 100.0 %, P5 =   26.8, mín =  19.01 | absoluto: d>3 en  88.7 %, P5 =    2.2
+B1c  n=  90 | relativo: d>3 en 100.0 %, P5 =   26.4, mín =  19.52 | absoluto: d>3 en  87.8 %, P5 =    2.5
+B2   n= 300 | relativo: d>3 en  98.7 %, P5 =    6.7, mín =   0.66 | absoluto: d>3 en  88.0 %, P5 =    2.1
+B3   n= 300 | relativo: d>3 en  97.3 %, P5 =    4.1, mín =   0.31 | absoluto: d>3 en  80.0 %, P5 =    1.2
+Solo spin (30 pacientes), ruido 1 %:
+B1   n= 300 | relativo: d>3 en  89.0 %, P5 =    1.4, mín =   0.28 | absoluto: d>3 en  78.3 %, P5 =    1.2
+B1c  n=  90 | relativo: d>3 en  84.4 %, P5 =    1.4, mín =   0.59 | absoluto: d>3 en  61.1 %, P5 =    1.1
+B2   n= 300 | relativo: d>3 en  98.7 %, P5 =    8.5, mín =   0.20 | absoluto: d>3 en  85.7 %, P5 =    1.5
+B3   n= 300 | relativo: d>3 en  97.3 %, P5 =    4.3, mín =   0.56 | absoluto: d>3 en  86.3 %, P5 =    1.6

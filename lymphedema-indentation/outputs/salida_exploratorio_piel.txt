@@ -1,0 +1,4 @@
+piel blanda (= subcutáneo), elástica         : s = 3.74; relajación a 300 s = 0.239 / 0.213
+piel 5 kPa, elástica                         : s = 1.68; relajación a 300 s = 0.097 / 0.118
+piel 30 kPa, elástica                        : s = 1.31; relajación a 300 s = 0.158 / 0.169
+piel 30 kPa, viscoelástica (G1/G 1, tv 10 s) : s = 1.22; relajación a 300 s = 0.347 / 0.318

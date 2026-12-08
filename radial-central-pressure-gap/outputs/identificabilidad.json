@@ -1,0 +1,207 @@
+{
+ "sigma_mmHg": 1.0,
+ "fs_Hz": 100.0,
+ "puntos": [
+  {
+   "familia": "A_radial_1.3mm",
+   "dPAM": 2.0,
+   "R_p": 55033528770.73506,
+   "r_r_mm": 1.3,
+   "bcrb_onda_1lat": 1.15,
+   "bcrb_onda_10lat": 1.1,
+   "sd_solo_prior": 1.69,
+   "bcrb_lavado_1lat": 1.09,
+   "bcrb_lavado_10lat": 1.04,
+   "bcrb_manguito_1lat": 1.14,
+   "bcrb_manguito_10lat": 1.05,
+   "bcrb_oclusion_1lat": 0.39,
+   "bcrb_oclusion_10lat": 0.31,
+   "confusion_onda": {
+    "+12": 0.053
+   },
+   "confusion_lavado": {
+    "+12": 0.091
+   },
+   "confusion_oclusion": {
+    "+12": 2.284
+   }
+  },
+  {
+   "familia": "A_radial_1.3mm",
+   "dPAM": 5.0,
+   "R_p": 21260481821.62908,
+   "r_r_mm": 1.3,
+   "bcrb_onda_1lat": 1.89,
+   "bcrb_onda_10lat": 1.65,
+   "sd_solo_prior": 4.07,
+   "bcrb_lavado_1lat": 1.66,
+   "bcrb_lavado_10lat": 1.42,
+   "bcrb_manguito_1lat": 1.85,
+   "bcrb_manguito_10lat": 1.48,
+   "bcrb_oclusion_1lat": 0.68,
+   "bcrb_oclusion_10lat": 0.56,
+   "confusion_onda": {
+    "+15": 0.039
+   },
+   "confusion_lavado": {
+    "+15": 0.069
+   },
+   "confusion_oclusion": {
+    "+15": 1.712
+   }
+  },
+  {
+   "familia": "A_radial_1.3mm",
+   "dPAM": 10.0,
+   "R_p": 10000196105.41629,
+   "r_r_mm": 1.3,
+   "bcrb_onda_1lat": 2.73,
+   "bcrb_onda_10lat": 2.11,
+   "sd_solo_prior": 7.68,
+   "bcrb_lavado_1lat": 2.25,
+   "bcrb_lavado_10lat": 1.44,
+   "bcrb_manguito_1lat": 2.57,
+   "bcrb_manguito_10lat": 1.55,
+   "bcrb_oclusion_1lat": 0.81,
+   "bcrb_oclusion_10lat": 0.53,
+   "confusion_onda": {
+    "+20": 0.023
+   },
+   "confusion_lavado": {
+    "+20": 0.039
+   },
+   "confusion_oclusion": {
+    "+20": 1.071
+   }
+  },
+  {
+   "familia": "A_radial_1.3mm",
+   "dPAM": 15.0,
+   "R_p": 6244302149.1695595,
+   "r_r_mm": 1.3,
+   "bcrb_onda_1lat": 4.1,
+   "bcrb_onda_10lat": 3.21,
+   "sd_solo_prior": 10.82,
+   "bcrb_lavado_1lat": 3.67,
+   "bcrb_lavado_10lat": 2.33,
+   "bcrb_manguito_1lat": 3.62,
+   "bcrb_manguito_10lat": 1.93,
+   "bcrb_oclusion_1lat": 0.88,
+   "bcrb_oclusion_10lat": 0.44,
+   "confusion_onda": {
+    "+25": 0.011,
+    "+5": 0.002
+   },
+   "confusion_lavado": {
+    "+25": 0.017,
+    "+5": 0.008
+   },
+   "confusion_oclusion": {
+    "+25": 0.698,
+    "+5": 2.44
+   }
+  },
+  {
+   "familia": "B_radial_1.0mm",
+   "dPAM": 5.0,
+   "R_p": 40842287282.80833,
+   "r_r_mm": 1.0,
+   "bcrb_onda_1lat": 3.05,
+   "bcrb_onda_10lat": 2.68,
+   "sd_solo_prior": 4.36,
+   "bcrb_lavado_1lat": 2.92,
+   "bcrb_lavado_10lat": 2.44,
+   "bcrb_manguito_1lat": 2.82,
+   "bcrb_manguito_10lat": 1.81,
+   "bcrb_oclusion_1lat": 0.49,
+   "bcrb_oclusion_10lat": 0.39,
+   "confusion_onda": {
+    "+15": 0.004
+   },
+   "confusion_lavado": {
+    "+15": 0.005
+   },
+   "confusion_oclusion": {
+    "+15": 1.781
+   }
+  },
+  {
+   "familia": "B_radial_1.0mm",
+   "dPAM": 10.0,
+   "R_p": 19155707925.07762,
+   "r_r_mm": 1.0,
+   "bcrb_onda_1lat": 4.78,
+   "bcrb_onda_10lat": 4.1,
+   "sd_solo_prior": 8.19,
+   "bcrb_lavado_1lat": 4.56,
+   "bcrb_lavado_10lat": 3.62,
+   "bcrb_manguito_1lat": 3.99,
+   "bcrb_manguito_10lat": 2.06,
+   "bcrb_oclusion_1lat": 0.76,
+   "bcrb_oclusion_10lat": 0.63,
+   "confusion_onda": {
+    "+20": 0.004
+   },
+   "confusion_lavado": {
+    "+20": 0.004
+   },
+   "confusion_oclusion": {
+    "+20": 1.301
+   }
+  },
+  {
+   "familia": "B_radial_1.0mm",
+   "dPAM": 15.0,
+   "R_p": 11923939476.976135,
+   "r_r_mm": 1.0,
+   "bcrb_onda_1lat": 6.05,
+   "bcrb_onda_10lat": 5.34,
+   "sd_solo_prior": 11.47,
+   "bcrb_lavado_1lat": 5.81,
+   "bcrb_lavado_10lat": 4.8,
+   "bcrb_manguito_1lat": 4.61,
+   "bcrb_manguito_10lat": 2.16,
+   "bcrb_oclusion_1lat": 0.9,
+   "bcrb_oclusion_10lat": 0.65,
+   "confusion_onda": {
+    "+25": 0.003,
+    "+5": 0.0
+   },
+   "confusion_lavado": {
+    "+25": 0.003,
+    "+5": 0.002
+   },
+   "confusion_oclusion": {
+    "+25": 0.961,
+    "+5": 3.648
+   }
+  },
+  {
+   "familia": "B_radial_1.0mm",
+   "dPAM": 20.0,
+   "R_p": 8305460398.094729,
+   "r_r_mm": 1.0,
+   "bcrb_onda_1lat": 7.1,
+   "bcrb_onda_10lat": 6.5,
+   "sd_solo_prior": 14.21,
+   "bcrb_lavado_1lat": 6.92,
+   "bcrb_lavado_10lat": 6.03,
+   "bcrb_manguito_1lat": 5.05,
+   "bcrb_manguito_10lat": 2.29,
+   "bcrb_oclusion_1lat": 0.99,
+   "bcrb_oclusion_10lat": 0.6,
+   "confusion_onda": {
+    "+30": 0.003,
+    "+10": 0.0
+   },
+   "confusion_lavado": {
+    "+30": 0.003,
+    "+10": 0.001
+   },
+   "confusion_oclusion": {
+    "+30": 0.721,
+    "+10": 3.052
+   }
+  }
+ ]
+}

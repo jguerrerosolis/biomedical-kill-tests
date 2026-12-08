@@ -1,0 +1,88 @@
+{
+ "dPAM_poblacion": {
+  "media": 6.35,
+  "sd": 5.18,
+  "p5": 1.3,
+  "p95": 16.89,
+  "frac>=10": 0.184
+ },
+ "nada_o_tubo_carga": {
+  "rmse": 8.19,
+  "sesgo": -6.35,
+  "p95_abs": 16.89,
+  "rmse_dPAM>=10": 16.0
+ },
+ "constante": {
+  "rmse": 5.18,
+  "sesgo": -0.16,
+  "p95_abs": 10.7,
+  "rmse_dPAM>=10": 10.31
+ },
+ "ftg_ganancia_continua": 0.9181,
+ "ftg": {
+  "rmse": 5.56,
+  "sesgo": -0.17,
+  "p95_abs": 11.39,
+  "rmse_dPAM>=10": 10.99
+ },
+ "onda": {
+  "ridge": {
+   "rmse": 4.13,
+   "sesgo": -0.16,
+   "p95_abs": 8.48,
+   "rmse_dPAM>=10": 7.52
+  },
+  "knn": {
+   "rmse": 4.0,
+   "sesgo": 0.3,
+   "p95_abs": 7.93,
+   "rmse_dPAM>=10": 7.27
+  },
+  "deteccion_mejor": {
+   "n_pos": 738,
+   "n_neg": 2097,
+   "sens_umbral_7.5": 0.74,
+   "espec_umbral_7.5": 0.873
+  }
+ },
+ "lavado": {
+  "ridge": {
+   "rmse": 4.12,
+   "sesgo": -0.16,
+   "p95_abs": 8.5,
+   "rmse_dPAM>=10": 7.51
+  },
+  "knn": {
+   "rmse": 4.04,
+   "sesgo": 0.26,
+   "p95_abs": 8.26,
+   "rmse_dPAM>=10": 7.37
+  },
+  "deteccion_mejor": {
+   "n_pos": 738,
+   "n_neg": 2097,
+   "sens_umbral_7.5": 0.725,
+   "espec_umbral_7.5": 0.864
+  }
+ },
+ "oclusion": {
+  "ridge": {
+   "rmse": 1.65,
+   "sesgo": -0.08,
+   "p95_abs": 3.38,
+   "rmse_dPAM>=10": 3.2
+  },
+  "knn": {
+   "rmse": 1.95,
+   "sesgo": -0.06,
+   "p95_abs": 3.68,
+   "rmse_dPAM>=10": 3.68
+  },
+  "deteccion_mejor": {
+   "n_pos": 738,
+   "n_neg": 2097,
+   "sens_umbral_7.5": 0.972,
+   "espec_umbral_7.5": 1.0
+  }
+ }
+}

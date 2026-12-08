@@ -1,0 +1,2 @@
+A f_loc 0-0,3: L máx mediana 2.0 mg/mL (p95 8.1); > 5,8: 0.11; > 10: 0.03; tiempo de conversión mediano 84 min
+B f_loc 0,7-0,95: L máx mediana 22.3 mg/mL (p95 68.4); > 5,8: 1.00; > 10: 0.97; tiempo de conversión mediano 3 min

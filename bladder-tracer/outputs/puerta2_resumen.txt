@@ -1,0 +1,4 @@
+ventana 30 min: dentro de max(25 %, 30 mL) 51.0 % | con b <= 0,5 77.5 % | Q < 10 mL/min 37.8 % | Q >= 10 60.5 % | error mediano 47 mL
+ventana 60 min: dentro de max(25 %, 30 mL) 55.8 % | con b <= 0,5 81.1 % | Q < 10 mL/min 47.4 % | Q >= 10 61.9 % | error mediano 36 mL
+Decisión literal (con ruido, N=500): ABANDONAR
+Informativo: deriva del balance de pesos en 24 h al 2 %: mediana 365 mL (P10-P90 116-1220)

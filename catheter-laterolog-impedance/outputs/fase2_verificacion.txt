@@ -1,0 +1,15 @@
+Malla: 180 x 665 = 119700 celdas
+1. Fuente puntual en el eje (sigma = 1): V*4*pi*sigma*d (ideal 1 menos efecto del contorno ~ d/80)
+   d =  1.000 mm: 0.9978   (con corrección de contorno de imagen 1 - d/80: 0.9875)
+   d =  1.969 mm: 0.9899   (con corrección de contorno de imagen 1 - d/80: 0.9754)
+   d =  4.927 mm: 0.9717   (con corrección de contorno de imagen 1 - d/80: 0.9384)
+   d =  9.689 mm: 0.9436   (con corrección de contorno de imagen 1 - d/80: 0.8789)
+   d = 19.896 mm: 0.8838   (con corrección de contorno de imagen 1 - d/80: 0.7513)
+2. Homogéneo sigma = 0.04: sigma_a = [0.04    0.04001 0.04   ]
+2. Homogéneo sigma = 0.35: sigma_a = [0.35    0.35003 0.34999]
+2. Homogéneo sigma = 1.6: sigma_a = [1.59999 1.59987 1.60003]
+3. Convergencia: malla fina 249 x 1056
+   depósito en grasa: normal [0.5593 3.282  0.4284]  fina [0.5588 3.2801 0.4283]  diferencia relativa máx 0.07 %
+   músculo anisótropo: normal [0.15   0.1488 0.1505]  fina [0.1501 0.1488 0.1505]  diferencia relativa máx 0.03 %
+   fuga por trayecto: normal [0.0393 0.0486 0.0367]  fina [0.0392 0.0482 0.0367]  diferencia relativa máx 0.84 %
+4. Tiempo por escenario: 0.86 s
