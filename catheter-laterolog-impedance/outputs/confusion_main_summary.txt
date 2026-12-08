@@ -1,0 +1,51 @@
+Global confusion (main): 60 patients, 40 A' states and 10 per B class; 1082 s
+Noise 1 %:
+B1   n= 600 | relative: d>3 in  94.7 %, P5 =    2.9, min =   0.24 | absolute: d>3 in  74.8 %, P5 =    1.3
+B1c  n= 180 | relative: d>3 in  92.2 %, P5 =    1.5, min =   0.28 | absolute: d>3 in  66.7 %, P5 =    0.8
+B2   n= 600 | relative: d>3 in  98.8 %, P5 =    6.4, min =   1.97 | absolute: d>3 in  69.3 %, P5 =    1.0
+B3   n= 600 | relative: d>3 in  98.3 %, P5 =    6.2, min =   0.92 | absolute: d>3 in  81.8 %, P5 =    1.2
+Noise 0.5 %:
+B1   n= 600 | relative: d>3 in  98.5 %, P5 =    5.8, min =   0.47 | absolute: d>3 in  92.5 %, P5 =    2.5
+B1c  n= 180 | relative: d>3 in  94.4 %, P5 =    2.9, min =   0.57 | absolute: d>3 in  84.4 %, P5 =    1.6
+B2   n= 600 | relative: d>3 in 100.0 %, P5 =   12.8, min =   3.93 | absolute: d>3 in  88.7 %, P5 =    2.0
+B3   n= 600 | relative: d>3 in  99.3 %, P5 =   12.4, min =   1.84 | absolute: d>3 in  92.8 %, P5 =    2.4
+Noise 2 %:
+B1   n= 600 | relative: d>3 in  91.7 %, P5 =    1.4, min =   0.12 | absolute: d>3 in  50.0 %, P5 =    0.6
+B1c  n= 180 | relative: d>3 in  88.3 %, P5 =    0.7, min =   0.14 | absolute: d>3 in  43.3 %, P5 =    0.4
+B2   n= 600 | relative: d>3 in  95.7 %, P5 =    3.2, min =   0.98 | absolute: d>3 in  37.7 %, P5 =    0.5
+B3   n= 600 | relative: d>3 in  95.2 %, P5 =    3.1, min =   0.46 | absolute: d>3 in  52.8 %, P5 =    0.6
+Noise 5 %:
+B1   n= 600 | relative: d>3 in  85.5 %, P5 =    0.6, min =   0.05 | absolute: d>3 in  15.0 %, P5 =    0.3
+B1c  n= 180 | relative: d>3 in  85.0 %, P5 =    0.3, min =   0.06 | absolute: d>3 in  10.0 %, P5 =    0.2
+B2   n= 600 | relative: d>3 in  87.7 %, P5 =    1.3, min =   0.39 | absolute: d>3 in   4.5 %, P5 =    0.2
+B3   n= 600 | relative: d>3 in  85.2 %, P5 =    1.2, min =   0.18 | absolute: d>3 in  14.8 %, P5 =    0.2
+Noise 1 %, rho0 = 0.05:
+B1   n= 600 | relative: d>3 in  94.7 %, P5 =    2.9, min =   0.24 | absolute: d>3 in  74.8 %, P5 =    1.3
+B1c  n= 180 | relative: d>3 in  92.2 %, P5 =    1.5, min =   0.28 | absolute: d>3 in  66.7 %, P5 =    0.8
+B2   n= 600 | relative: d>3 in  99.2 %, P5 =    6.6, min =   2.00 | absolute: d>3 in  69.3 %, P5 =    1.0
+B3   n= 600 | relative: d>3 in  98.3 %, P5 =    6.2, min =   0.93 | absolute: d>3 in  81.8 %, P5 =    1.2
+Noise 1 %, rho0 = 0.5:
+B1   n= 600 | relative: d>3 in  94.5 %, P5 =    2.9, min =   0.23 | absolute: d>3 in  74.3 %, P5 =    1.2
+B1c  n= 180 | relative: d>3 in  92.2 %, P5 =    1.4, min =   0.28 | absolute: d>3 in  66.7 %, P5 =    0.8
+B2   n= 600 | relative: d>3 in  98.8 %, P5 =    6.0, min =   1.82 | absolute: d>3 in  67.7 %, P5 =    0.9
+B3   n= 600 | relative: d>3 in  98.0 %, P5 =    5.9, min =   0.90 | absolute: d>3 in  81.0 %, P5 =    1.2
+Only fat (30 patients), noise 1 %:
+B1   n= 300 | relative: d>3 in  99.3 %, P5 =    9.6, min =   2.72 | absolute: d>3 in  98.0 %, P5 =    4.4
+B1c  n=  90 | relative: d>3 in  95.6 %, P5 =    5.5, min =   0.62 | absolute: d>3 in  87.8 %, P5 =    2.3
+B2   n= 300 | relative: d>3 in 100.0 %, P5 =   13.8, min =   3.70 | absolute: d>3 in  96.7 %, P5 =    3.7
+B3   n= 300 | relative: d>3 in  99.7 %, P5 =   11.7, min =   2.41 | absolute: d>3 in  93.7 %, P5 =    2.4
+Only muscle (30 patients), noise 1 %:
+B1   n= 300 | relative: d>3 in  90.0 %, P5 =    2.0, min =   0.24 | absolute: d>3 in  69.3 %, P5 =    0.8
+B1c  n=  90 | relative: d>3 in  88.9 %, P5 =    1.2, min =   0.28 | absolute: d>3 in  68.9 %, P5 =    0.7
+B2   n= 300 | relative: d>3 in  97.7 %, P5 =    4.3, min =   1.97 | absolute: d>3 in  62.7 %, P5 =    0.9
+B3   n= 300 | relative: d>3 in  97.0 %, P5 =    4.3, min =   0.92 | absolute: d>3 in  83.0 %, P5 =    1.5
+Only disk (30 patients), noise 1 %:
+B1   n= 300 | relative: d>3 in 100.0 %, P5 =   50.1, min =  39.37 | absolute: d>3 in  96.7 %, P5 =    3.7
+B1c  n=  90 | relative: d>3 in 100.0 %, P5 =   48.4, min =  33.98 | absolute: d>3 in  94.4 %, P5 =    2.9
+B2   n= 300 | relative: d>3 in 100.0 %, P5 =   10.1, min =   3.32 | absolute: d>3 in  87.0 %, P5 =    2.0
+B3   n= 300 | relative: d>3 in  99.7 %, P5 =    9.6, min =   2.41 | absolute: d>3 in  89.0 %, P5 =    1.6
+Only spin (30 patients), noise 1 %:
+B1   n= 300 | relative: d>3 in  89.3 %, P5 =    2.0, min =   0.24 | absolute: d>3 in  75.7 %, P5 =    1.3
+B1c  n=  90 | relative: d>3 in  84.4 %, P5 =    0.9, min =   0.28 | absolute: d>3 in  64.4 %, P5 =    0.7
+B2   n= 300 | relative: d>3 in  97.7 %, P5 =    4.4, min =   1.97 | absolute: d>3 in  84.0 %, P5 =    1.2
+B3   n= 300 | relative: d>3 in  97.0 %, P5 =    5.1, min =   0.92 | absolute: d>3 in  90.0 %, P5 =    1.8

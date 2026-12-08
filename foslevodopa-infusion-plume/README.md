@@ -12,9 +12,9 @@ The solution has a pH of about 7.4, an osmolality of 2200 to 2700 mOsm/kg and 24
 
 Each gate is in the docstring of its script, fixed before running.
 
-- Test 1 (`penacho.py`): fraction of 2000 scenarios in which levodopa exceeds 10 mg/mL anywhere. Below 10 %, dies; above 50 %, continues; in between, inconclusive.
-- Test 2 (`penacho_pk.py`): for each of two readings of the fraction converted locally, the fraction of scenarios with interstitial levodopa above 5.8 mg/mL. Below 10 %, precipitation is improbable under that reading; above 50 %, plausible.
-- Test 3 (`penacho_mm.py`, saturable conversion): fraction of scenarios with interstitial levodopa above 5.8 mg/mL. Below 10 %, dies; above 50 %, continues; otherwise inconclusive.
+- Test 1 (`plume.py`): fraction of 2000 scenarios in which levodopa exceeds 10 mg/mL anywhere. Below 10 %, dies; above 50 %, continues; in between, inconclusive.
+- Test 2 (`plume_pk.py`): for each of two readings of the fraction converted locally, the fraction of scenarios with interstitial levodopa above 5.8 mg/mL. Below 10 %, precipitation is improbable under that reading; above 50 %, plausible.
+- Test 3 (`plume_mm.py`, saturable conversion): fraction of scenarios with interstitial levodopa above 5.8 mg/mL. Below 10 %, dies; above 50 %, continues; otherwise inconclusive.
 
 ## What was done
 
@@ -34,7 +34,7 @@ All three tests use a steady-state spherical model around the cannula tip (r0 = 
 | 3, Michaelis-Menten | 0.011 above 5.8 mg/mL, 0.001 above 10; median peak 0.27 mg/mL (p95 2.84) |
 | 3, Km 10 to 30 mM only | 0.05 above 5.8 mg/mL |
 
-Test 1 depended entirely on the unknown local conversion time: the fraction above 10 mg/mL fell from 0.99 for 1 to 10 min to 0.04 for 2 to 6 h (breakdown in `outputs/salida_penacho.txt`).
+Test 1 depended entirely on the unknown local conversion time: the fraction above 10 mg/mL fell from 0.99 for 1 to 10 min to 0.04 for 2 to 6 h (breakdown in `outputs/output_plume.txt`).
 
 ## Verdict
 
@@ -57,15 +57,15 @@ At 870 mM substrate the phosphatase runs at its maximum rate, and first-order ha
 Requires Python 3 with NumPy and SciPy (tested with Python 3.15, NumPy 2.5.5, SciPy 1.18.1). Run from this folder:
 
 ```
-python src/penacho.py       # test 1, about 2 min, writes outputs/resultados_penacho.csv (about 300 kB, not committed)
-python src/penacho_pk.py    # test 2, about 2 min
-python src/penacho_mm.py    # test 3, about 2 min, writes outputs/resultados_penacho_mm.csv
+python src/plume.py       # test 1, about 2 min, writes outputs/results_plume.csv (about 300 kB, not committed)
+python src/plume_pk.py    # test 2, about 2 min
+python src/plume_mm.py    # test 3, about 2 min, writes outputs/results_plume_mm.csv
 ```
 
-The breakdown by conversion time at the end of `outputs/salida_penacho.txt` was computed afterwards from the test 1 CSV:
+The breakdown by conversion time at the end of `outputs/output_plume.txt` was computed afterwards from the test 1 CSV:
 
 ```
-python -c "import numpy as np; F=np.loadtxt('outputs/resultados_penacho.csv',delimiter=','); print('global >5.8:', round(np.mean(F[:,4]>5.8),2)); [print(a,b,'>10:',round(np.mean(F[(F[:,1]>=a)&(F[:,1]<b),4]>10),2),' >5.8:',round(np.mean(F[(F[:,1]>=a)&(F[:,1]<b),4]>5.8),2)) for a,b in [(1,10),(10,30),(30,60),(60,120),(120,360)]]"
+python -c "import numpy as np; F=np.loadtxt('outputs/results_plume.csv',delimiter=','); print('global >5.8:', round(np.mean(F[:,4]>5.8),2)); [print(a,b,'>10:',round(np.mean(F[(F[:,1]>=a)&(F[:,1]<b),4]>10),2),' >5.8:',round(np.mean(F[(F[:,1]>=a)&(F[:,1]<b),4]>5.8),2)) for a,b in [(1,10),(10,30),(30,60),(60,120),(120,360)]]"
 ```
 
-Reference outputs are in `outputs/`. Printed text is in Spanish.
+Reference outputs are in `outputs/`.

@@ -1,0 +1,8 @@
+Infant E: median 1.89 g/h (P10-P90 0.85-3.92); ventilation Q·Δc median 29.0 g/h; signal/ventilation median 6.5 %
+median error 1.02 g/h = 25 mL/kg/day
+|error| <= 20 mL/kg/day: 41.2 %  | <= 40: 68.4 %  | <= 20 with RH <= 60 %: 47.1 %
+Literal decision: ABANDON
+Informative: sensor errors x0.5: <= 20 mL/kg/day in 68.8 %
+Informative: sensor errors x0.25: <= 20 mL/kg/day in 91.0 %
+Informative: sensor errors x0.1: <= 20 mL/kg/day in 99.7 %
+Informative: sensor errors x0.05: <= 20 mL/kg/day in 100.0 %

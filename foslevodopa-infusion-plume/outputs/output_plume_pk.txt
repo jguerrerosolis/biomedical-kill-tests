@@ -1,0 +1,2 @@
+A f_loc 0-0.3: median peak L 2.0 mg/mL (p95 8.1); > 5.8: 0.11; > 10: 0.03; median conversion time 84 min
+B f_loc 0.7-0.95: median peak L 22.3 mg/mL (p95 68.4); > 5.8: 1.00; > 10: 0.97; median conversion time 3 min

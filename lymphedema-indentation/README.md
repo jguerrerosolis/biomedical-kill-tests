@@ -10,7 +10,7 @@ The physical idea: the poroelastic relaxation time scales with the square of the
 
 ## Kill criterion
 
-Written in the docstring of `src/puerta_dos_radios.py` before running.
+Written in the docstring of `src/gate_two_radii.py` before running.
 
 - G1: AUC of log s (fluid class against the rest) ≥ 0.85, continue; < 0.75, dies; in between, inconclusive.
 - G2 (added information over a single indenter, the prior art): the AUC of log s must exceed by at least 0.10 the best of four single-radius comparators, each taken in its best direction: relaxation at 300 s, y(300), and half-relaxation time, t50, for each radius. If it does not, the idea dies even if it passes G1.
@@ -18,9 +18,9 @@ Written in the docstring of `src/puerta_dos_radios.py` before running.
 
 ## What was done
 
-- `src/fe_poro.py`: axisymmetric finite elements for linear Biot poroelasticity with one-term Prony deviatoric viscoelasticity (Taylor-Hood triangles), rigid frictionless flat punch, held indentation.
-- `src/verificar.py` checks the code against theory. Values: F0/F∞ = 1.42 against 1.40 for a homogeneous poroelastic half-space, time ratio 3.6 against about 4 between the two radii, and the same t50 for both radii in a viscoelastic medium.
-- `src/puerta_dos_radios.py` is the gate. Layered limb: skin 1.5 to 3 mm, subcutaneous tissue 5 to 15 mm, muscle 20 mm on rigid impermeable bone, impermeable surface, 0.5 mm indentation held for 300 s. Four subcutaneous classes (fluid, fat, fibrosis, normal), 30 limbs each, with permeability, shear modulus and viscous fraction drawn per class and skin and muscle properties varying between people.
+- `src/fe_pore.py`: axisymmetric finite elements for linear Biot poroelasticity with one-term Prony deviatoric viscoelasticity (Taylor-Hood triangles), rigid frictionless flat punch, held indentation.
+- `src/verify.py` checks the code against theory. Values: F0/F∞ = 1.42 against 1.40 for a homogeneous poroelastic half-space, time ratio 3.6 against about 4 between the two radii, and the same t50 for both radii in a viscoelastic medium.
+- `src/gate_two_radii.py` is the gate. Layered limb: skin 1.5 to 3 mm, subcutaneous tissue 5 to 15 mm, muscle 20 mm on rigid impermeable bone, impermeable surface, 0.5 mm indentation held for 300 s. Four subcutaneous classes (fluid, fat, fibrosis, normal), 30 limbs each, with permeability, shear modulus and viscous fraction drawn per class and skin and muscle properties varying between people.
 - Simulated measurement for both radii: sampling at 1 Hz to 300 s, white noise of 0.5 % of F(0.5 s), random linear drift with SD 1 % at 300 s, smoothing by a non-negative sum of exponentials. The index s (0.25 to 10) is the factor that best overlays the 5 mm curve on the time-rescaled 2.5 mm curve.
 - Two exploratory scripts, run after the gate, look for the cause.
 
@@ -33,7 +33,7 @@ Written in the docstring of `src/puerta_dos_radios.py` before running.
 | Best single-radius comparator (y(300), a = 2.5 mm) | 0.719 |
 | Other comparators: y(300) at 5 mm, t50 at 2.5 mm, t50 at 5 mm | 0.675, 0.523, 0.555 |
 
-Exploratory, fixed fluid-rich subcutaneous tissue (`salida_exploratorio_piel.txt`): s = 3.74 when the skin is as soft as the subcutaneous layer, 1.68 with 5 kPa skin, 1.31 with 30 kPa skin and 1.22 with viscoelastic 30 kPa skin. With larger radii of 8 and 16 mm (`salida_exploratorio_radios.txt`), s = 1.08 to 1.09 for fluid and 0.90 to 0.94 for fat.
+Exploratory, fixed fluid-rich subcutaneous tissue (`output_exploratory_skin.txt`): s = 3.74 when the skin is as soft as the subcutaneous layer, 1.68 with 5 kPa skin, 1.31 with 30 kPa skin and 1.22 with viscoelastic 30 kPa skin. With larger radii of 8 and 16 mm (`output_exploratory_radii.txt`), s = 1.08 to 1.09 for fluid and 0.90 to 0.94 for fat.
 
 ## Verdict
 
@@ -55,10 +55,10 @@ The skin is 10 to 50 times stiffer than the subcutaneous tissue and spreads the 
 Requires Python 3 with NumPy and SciPy (tested with Python 3.15, NumPy 2.5.5, SciPy 1.18.1). Run from this folder:
 
 ```
-python src/verificar.py
-python src/exploratorio_piel.py
-python src/exploratorio_radios_grandes.py
-python src/puerta_dos_radios.py        # optional argument: limbs per class (default 30)
+python src/verify.py
+python src/exploratory_skin.py
+python src/exploratory_large_radii.py
+python src/gate_two_radii.py        # optional argument: limbs per class (default 30)
 ```
 
-Each of the first three scripts took under 2 minutes on a desktop PC (about 105 s each with seven scripts running in parallel). The gate takes about 15 minutes (925 s in the original run) and writes `outputs/resultados_puerta.csv`. Reference outputs are in `outputs/`; `salida_verificar.txt` was generated when the entry was assembled and matches the values above. Printed text is in Spanish.
+Each of the first three scripts took under 2 minutes on a desktop PC (about 105 s each with seven scripts running in parallel). The gate takes about 15 minutes (925 s in the original run) and writes `outputs/gate_results.csv`. Reference outputs are in `outputs/`; `output_verify.txt` was generated when the entry was assembled and matches the values above. Printed text was in Spanish in the original runs; the reference outputs were translated afterwards and the numbers are unchanged.

@@ -1,6 +1,0 @@
-Cota bayesiana local del desplazamiento de la punta dentro del depósito (mm, 1 DE)
-Ruido sqrt(2) x 1 % por observable; molestos con información previa de su rango.
-grasa, depósito pequeño: cota 1.29 mm (sin molestos 0.030 mm); dlog(sigma_a)/d(desplazamiento) = [-0.01  -0.37   0.304] por mm
-grasa, depósito grande: cota 18.42 mm (sin molestos 0.836 mm); dlog(sigma_a)/d(desplazamiento) = [-0.009  0.008 -0.012] por mm
-músculo, depósito pequeño: cota 0.71 mm (sin molestos 0.038 mm); dlog(sigma_a)/d(desplazamiento) = [-0.019 -0.353  0.116] por mm
-músculo, depósito grande: cota 16.87 mm (sin molestos 1.188 mm); dlog(sigma_a)/d(desplazamiento) = [-0.006  0.004 -0.009] por mm

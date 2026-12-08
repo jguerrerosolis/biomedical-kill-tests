@@ -1,0 +1,4 @@
+window 30 min: within max(25 %, 30 mL) 51.0 % | with b <= 0.5 77.5 % | Q < 10 mL/min 37.8 % | Q >= 10 60.5 % | median error 47 mL
+window 60 min: within max(25 %, 30 mL) 55.8 % | with b <= 0.5 81.1 % | Q < 10 mL/min 47.4 % | Q >= 10 61.9 % | median error 36 mL
+Literal decision (with noise, N=500): ABANDON
+Informative: weight balance drift over 24 h at 2 %: median 365 mL (P10-P90 116-1220)

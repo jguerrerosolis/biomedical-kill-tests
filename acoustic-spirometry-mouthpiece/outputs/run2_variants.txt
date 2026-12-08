@@ -1,0 +1,4 @@
+source at midpoint, flowmeter 0-1.5e5  | leak10 AUC=0.67 sens@spec90=0.26 | leak20 AUC=0.75 sens@spec90=0.41 | closed AUC=0.99 sens@spec90=0.99
+source near the mouth, 0-1.5e5         | leak10 AUC=0.79 sens@spec90=0.43 | leak20 AUC=0.94 sens@spec90=0.83 | closed AUC=0.95 sens@spec90=0.84
+source near the mouth, far end nearly closed | leak10 AUC=0.89 sens@spec90=0.68 | leak20 AUC=0.99 sens@spec90=0.97 | closed AUC=0.93 sens@spec90=0.81
+source near the flowmeter, far end nearly closed | leak10 AUC=0.91 sens@spec90=0.71 | leak20 AUC=0.99 sens@spec90=0.98 | closed AUC=0.99 sens@spec90=0.97

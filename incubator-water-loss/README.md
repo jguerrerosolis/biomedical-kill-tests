@@ -28,7 +28,7 @@ Decision over 100,000 scenarios:
 
 ## What was done
 
-Monte Carlo of the vapour balance (`src/puerta2.py`), absolute humidity from the Magnus formula, 100,000 scenarios drawn from the ranges above. As an informative check, the same run with all sensor errors scaled by 0.5, 0.25, 0.1 and 0.05.
+Monte Carlo of the vapour balance (`src/gate2.py`), absolute humidity from the Magnus formula, 100,000 scenarios drawn from the ranges above. As an informative check, the same run with all sensor errors scaled by 0.5, 0.25, 0.1 and 0.05.
 
 ## Result
 
@@ -60,7 +60,7 @@ Before writing code, do the one-line calculation of signal against the large ter
 
 ```
 pip install numpy
-python src/puerta2.py
+python src/gate2.py
 ```
 
-Python 3 with NumPy. Runs in about 1 second. Writes `outputs/puerta2_resumen.txt` (Spanish labels; "Decisión literal: ABANDONAR" means the literal decision is abandon). Fixed seed, so the output matches the reference file exactly.
+Python 3 with NumPy. Runs in about 1 second. Writes `outputs/gate2_summary.txt`. Fixed seed, so the output matches the reference file exactly.

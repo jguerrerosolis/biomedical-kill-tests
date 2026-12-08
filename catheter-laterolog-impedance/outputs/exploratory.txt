@@ -1,0 +1,6 @@
+EXPLORATORY. 30 patients; noise 1 %, mode relative to the baseline.
+1. Depot almost reabsorbed (tip inside), n = 300:
+   distance to the nearest B class: median 13.4, P5 1.2; false alarm (d < 3) in 15.0 %
+   distance to the normal A' states: median 40.7 (if large, it falls outside what the detector calls normal)
+2. B4, new pocket around the withdrawn tip, n = 300:
+   distance to A': median 65.3, P5 8.5; separated (d > 3) in 98.7 %

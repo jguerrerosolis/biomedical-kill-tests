@@ -1,3 +1,0 @@
-atenuación con ruido 5 %: n = 1892 | B |e|<=5 en  67.9 %, <=10 en  91.2 %, P95 =  12.2 mmHg, ESS mediana 30
-atenuación con ruido 10 %: n = 1892 | B |e|<=5 en  67.0 %, <=10 en  91.0 %, P95 =  12.2 mmHg, ESS mediana 93
-atenuación con ruido 20 %: n = 1892 | B |e|<=5 en  66.6 %, <=10 en  91.3 %, P95 =  11.9 mmHg, ESS mediana 239

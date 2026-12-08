@@ -24,10 +24,10 @@ Comparators: do nothing (ΔMAP = 0), a generalised transfer function, and an ada
 
 Simulation only; no patient data were used.
 
-- `src/modelo.py`: linear model solved per heartbeat harmonic. Aorta: half-sine ejection into a three-element Windkessel plus a lower-body reflection. Arm: brachial and radial lossy lines, an elbow branch (ulnar and forearm) and a hand bed. Catheter: natural frequency 10 to 40 Hz, damping 0.1 to 1.0. Twenty parameters with physiological ranges. Nominal ΔMAP is 4.3 mmHg.
-- `src/fase2_identificabilidad.py`: eight operating points (radial radius 1.3 mm with ΔMAP 2, 5, 10, 15; radial radius 1.0 mm with ΔMAP 5, 10, 15, 20). For each: the local Bayesian Cramér-Rao bound, and a global confusion search (constrained SLSQP, 8 starts) for an in-range case with ΔMAP 10 mmHg higher or lower whose radial wave is as close as possible. Repeated with the flush, cuff (6 mmHg error) and occlusion routes.
-- `src/fase2_comparadores.py`: 20,000 training and 4,000 test cases drawn from the parameter prior, 1 mmHg noise, ridge and k-nearest-neighbour regressors as an approximation of the best a trained algorithm could do, against the comparators.
-- `src/fase2_figuras.py`: plot of a confusable pair (ΔMAP 5 against 15 mmHg).
+- `src/model.py`: linear model solved per heartbeat harmonic. Aorta: half-sine ejection into a three-element Windkessel plus a lower-body reflection. Arm: brachial and radial lossy lines, an elbow branch (ulnar and forearm) and a hand bed. Catheter: natural frequency 10 to 40 Hz, damping 0.1 to 1.0. Twenty parameters with physiological ranges. Nominal ΔMAP is 4.3 mmHg.
+- `src/phase2_identifiability.py`: eight operating points (radial radius 1.3 mm with ΔMAP 2, 5, 10, 15; radial radius 1.0 mm with ΔMAP 5, 10, 15, 20). For each: the local Bayesian Cramér-Rao bound, and a global confusion search (constrained SLSQP, 8 starts) for an in-range case with ΔMAP 10 mmHg higher or lower whose radial wave is as close as possible. Repeated with the flush, cuff (6 mmHg error) and occlusion routes.
+- `src/phase2_comparators.py`: 20,000 training and 4,000 test cases drawn from the parameter prior, 1 mmHg noise, ridge and k-nearest-neighbour regressors as an approximation of the best a trained algorithm could do, against the comparators.
+- `src/phase2_figures.py`: plot of a confusable pair (ΔMAP 5 against 15 mmHg).
 
 ## Result
 
@@ -72,11 +72,11 @@ Python 3 with numpy, scipy and matplotlib. Fixed seeds. Outputs go to `outputs/`
 
 ```
 pip install numpy scipy matplotlib
-python src/fase2_identificabilidad.py > outputs/log_identificabilidad.txt
-python src/fase2_comparadores.py > outputs/log_comparadores.txt
-python src/fase2_figuras.py
+python src/phase2_identifiability.py > outputs/log_identifiability.txt
+python src/phase2_comparators.py > outputs/log_comparators.txt
+python src/phase2_figures.py
 ```
 
-Runtimes on a desktop PC: `fase2_identificabilidad.py` about 20 minutes (1170 s, single process, measured while another job was running), `fase2_comparadores.py` about 80 s, `fase2_figuras.py` a few seconds. All three were rerun from this folder and match the reference outputs exactly. `fase2_figuras.py` reads one of the `.npy` parameter files written by `fase2_identificabilidad.py`; those files are not kept here and are ignored by git. `outputs/par_confundible.png` shows the confusable pair (aorta, observed radial wave, radial wave with the hand occluded); its labels are in Spanish. No data are used.
+Runtimes on a desktop PC: `phase2_identifiability.py` about 20 minutes (1170 s, single process, measured while another job was running), `phase2_comparators.py` about 80 s, `phase2_figures.py` a few seconds. All three were rerun from this folder and match the reference outputs exactly. `phase2_figures.py` reads one of the `.npy` parameter files written by `phase2_identifiability.py`; those files are not kept here and are ignored by git. `outputs/confusable_pair.png` shows the confusable pair (aorta, observed radial wave, radial wave with the hand occluded). No data are used.
 
-Output keys are in Spanish: "onda" = wave alone, "lavado" = flush test, "manguito" = cuff, "oclusion" = distal hand occlusion, "confusion_*" = minimum RMS residual in mmHg for the target ΔMAP, "bcrb_*" = local bound in mmHg, "nada_o_tubo_carga" = do nothing or tube-load, "constante" = population constant, "ftg" = generalised transfer function.
+Output keys: "wave" = wave alone, "flush" = flush test, "cuff" = cuff, "occlusion" = distal hand occlusion, "confusion_*" = minimum RMS residual in mmHg for the target ΔMAP, "bcrb_*" = local bound in mmHg, "nothing_or_tube_load" = do nothing or tube-load, "constant" = population constant, "gtf" = generalised transfer function.

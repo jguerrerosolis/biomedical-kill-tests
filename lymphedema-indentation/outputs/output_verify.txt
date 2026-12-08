@@ -1,0 +1,6 @@
+mesh: 5330 u DOFs, 693 p DOFs, 8.2 s
+one simulation: 36.5 s
+V1: F0/Finf = 1.419 (a=2.5) and 1.461 (a=5); theory 1.40
+V2: t50 = 55.1 s and 197.6 s; ratio 3.58 (theory about 4)
+    a^2/c: 89.3 s and 357.1 s
+V3: F0/Finf = 3.00 and 3.00; t50 = 6.93 and 6.93 s

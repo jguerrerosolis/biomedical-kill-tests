@@ -1,0 +1,207 @@
+{
+ "sigma_mmHg": 1.0,
+ "fs_Hz": 100.0,
+ "points": [
+  {
+   "family": "A_radial_1.3mm",
+   "dMAP": 2.0,
+   "R_p": 55033528770.73506,
+   "r_r_mm": 1.3,
+   "bcrb_wave_1beat": 1.15,
+   "bcrb_wave_10beat": 1.1,
+   "sd_prior_only": 1.69,
+   "bcrb_flush_1beat": 1.09,
+   "bcrb_flush_10beat": 1.04,
+   "bcrb_cuff_1beat": 1.14,
+   "bcrb_cuff_10beat": 1.05,
+   "bcrb_occlusion_1beat": 0.39,
+   "bcrb_occlusion_10beat": 0.31,
+   "confusion_wave": {
+    "+12": 0.053
+   },
+   "confusion_flush": {
+    "+12": 0.091
+   },
+   "confusion_occlusion": {
+    "+12": 2.284
+   }
+  },
+  {
+   "family": "A_radial_1.3mm",
+   "dMAP": 5.0,
+   "R_p": 21260481821.62908,
+   "r_r_mm": 1.3,
+   "bcrb_wave_1beat": 1.89,
+   "bcrb_wave_10beat": 1.65,
+   "sd_prior_only": 4.07,
+   "bcrb_flush_1beat": 1.66,
+   "bcrb_flush_10beat": 1.42,
+   "bcrb_cuff_1beat": 1.85,
+   "bcrb_cuff_10beat": 1.48,
+   "bcrb_occlusion_1beat": 0.68,
+   "bcrb_occlusion_10beat": 0.56,
+   "confusion_wave": {
+    "+15": 0.039
+   },
+   "confusion_flush": {
+    "+15": 0.069
+   },
+   "confusion_occlusion": {
+    "+15": 1.712
+   }
+  },
+  {
+   "family": "A_radial_1.3mm",
+   "dMAP": 10.0,
+   "R_p": 10000196105.41629,
+   "r_r_mm": 1.3,
+   "bcrb_wave_1beat": 2.73,
+   "bcrb_wave_10beat": 2.11,
+   "sd_prior_only": 7.68,
+   "bcrb_flush_1beat": 2.25,
+   "bcrb_flush_10beat": 1.44,
+   "bcrb_cuff_1beat": 2.57,
+   "bcrb_cuff_10beat": 1.55,
+   "bcrb_occlusion_1beat": 0.81,
+   "bcrb_occlusion_10beat": 0.53,
+   "confusion_wave": {
+    "+20": 0.023
+   },
+   "confusion_flush": {
+    "+20": 0.039
+   },
+   "confusion_occlusion": {
+    "+20": 1.071
+   }
+  },
+  {
+   "family": "A_radial_1.3mm",
+   "dMAP": 15.0,
+   "R_p": 6244302149.1695595,
+   "r_r_mm": 1.3,
+   "bcrb_wave_1beat": 4.1,
+   "bcrb_wave_10beat": 3.21,
+   "sd_prior_only": 10.82,
+   "bcrb_flush_1beat": 3.67,
+   "bcrb_flush_10beat": 2.33,
+   "bcrb_cuff_1beat": 3.62,
+   "bcrb_cuff_10beat": 1.93,
+   "bcrb_occlusion_1beat": 0.88,
+   "bcrb_occlusion_10beat": 0.44,
+   "confusion_wave": {
+    "+25": 0.011,
+    "+5": 0.002
+   },
+   "confusion_flush": {
+    "+25": 0.017,
+    "+5": 0.008
+   },
+   "confusion_occlusion": {
+    "+25": 0.698,
+    "+5": 2.44
+   }
+  },
+  {
+   "family": "B_radial_1.0mm",
+   "dMAP": 5.0,
+   "R_p": 40842287282.80833,
+   "r_r_mm": 1.0,
+   "bcrb_wave_1beat": 3.05,
+   "bcrb_wave_10beat": 2.68,
+   "sd_prior_only": 4.36,
+   "bcrb_flush_1beat": 2.92,
+   "bcrb_flush_10beat": 2.44,
+   "bcrb_cuff_1beat": 2.82,
+   "bcrb_cuff_10beat": 1.81,
+   "bcrb_occlusion_1beat": 0.49,
+   "bcrb_occlusion_10beat": 0.39,
+   "confusion_wave": {
+    "+15": 0.004
+   },
+   "confusion_flush": {
+    "+15": 0.005
+   },
+   "confusion_occlusion": {
+    "+15": 1.781
+   }
+  },
+  {
+   "family": "B_radial_1.0mm",
+   "dMAP": 10.0,
+   "R_p": 19155707925.07762,
+   "r_r_mm": 1.0,
+   "bcrb_wave_1beat": 4.78,
+   "bcrb_wave_10beat": 4.1,
+   "sd_prior_only": 8.19,
+   "bcrb_flush_1beat": 4.56,
+   "bcrb_flush_10beat": 3.62,
+   "bcrb_cuff_1beat": 3.99,
+   "bcrb_cuff_10beat": 2.06,
+   "bcrb_occlusion_1beat": 0.76,
+   "bcrb_occlusion_10beat": 0.63,
+   "confusion_wave": {
+    "+20": 0.004
+   },
+   "confusion_flush": {
+    "+20": 0.004
+   },
+   "confusion_occlusion": {
+    "+20": 1.301
+   }
+  },
+  {
+   "family": "B_radial_1.0mm",
+   "dMAP": 15.0,
+   "R_p": 11923939476.976135,
+   "r_r_mm": 1.0,
+   "bcrb_wave_1beat": 6.05,
+   "bcrb_wave_10beat": 5.34,
+   "sd_prior_only": 11.47,
+   "bcrb_flush_1beat": 5.81,
+   "bcrb_flush_10beat": 4.8,
+   "bcrb_cuff_1beat": 4.61,
+   "bcrb_cuff_10beat": 2.16,
+   "bcrb_occlusion_1beat": 0.9,
+   "bcrb_occlusion_10beat": 0.65,
+   "confusion_wave": {
+    "+25": 0.003,
+    "+5": 0.0
+   },
+   "confusion_flush": {
+    "+25": 0.003,
+    "+5": 0.002
+   },
+   "confusion_occlusion": {
+    "+25": 0.961,
+    "+5": 3.648
+   }
+  },
+  {
+   "family": "B_radial_1.0mm",
+   "dMAP": 20.0,
+   "R_p": 8305460398.094729,
+   "r_r_mm": 1.0,
+   "bcrb_wave_1beat": 7.1,
+   "bcrb_wave_10beat": 6.5,
+   "sd_prior_only": 14.21,
+   "bcrb_flush_1beat": 6.92,
+   "bcrb_flush_10beat": 6.03,
+   "bcrb_cuff_1beat": 5.05,
+   "bcrb_cuff_10beat": 2.29,
+   "bcrb_occlusion_1beat": 0.99,
+   "bcrb_occlusion_10beat": 0.6,
+   "confusion_wave": {
+    "+30": 0.003,
+    "+10": 0.0
+   },
+   "confusion_flush": {
+    "+30": 0.003,
+    "+10": 0.001
+   },
+   "confusion_occlusion": {
+    "+30": 0.721,
+    "+10": 3.052
+   }
+  }
+ ]
+}

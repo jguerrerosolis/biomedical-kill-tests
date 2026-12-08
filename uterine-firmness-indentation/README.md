@@ -26,7 +26,7 @@ Informative: 10 % noise; h from 4 to 6 cm; single-radius trend in the same patie
 
 ## What was done
 
-`src/modelo.py` solves the layer on half-space problem in Hankel space (Love solution, a 6×6 system per wavenumber) with the punch pressure discretised into rings. `src/verifica.py` checks it against known limits: equal layer and substrate match Boussinesq exactly; homogeneous punch stiffness is exact to 0.03 % with 30 rings; a thin layer tends to E2/E1 within 3 % and a thick layer to 1; at low contrast (ratio 1.2) it matches Gao (1992) within 0.6 %. `src/puerta2.py` builds the table g(h/a, E2/E1), simulates the population and runs both estimators. `src/control_sin_ruido.py` reruns the estimator without noise and at 1 % noise.
+`src/model.py` solves the layer on half-space problem in Hankel space (Love solution, a 6×6 system per wavenumber) with the punch pressure discretised into rings. `src/verify.py` checks it against known limits: equal layer and substrate match Boussinesq exactly; homogeneous punch stiffness is exact to 0.03 % with 30 rings; a thin layer tends to E2/E1 within 3 % and a thick layer to 1; at low contrast (ratio 1.2) it matches Gao (1992) within 0.6 %. `src/gate2.py` builds the table g(h/a, E2/E1), simulates the population and runs both estimators. `src/noiseless_control.py` reruns the estimator without noise and at 1 % noise.
 
 ## Result
 
@@ -64,9 +64,9 @@ Inverting a layer on a substrate with three indenter radii is ill-conditioned: 1
 ```
 pip install numpy scipy
 cd src
-python puerta2.py            # gate run, writes ../outputs/puerta2_resumen.txt
-python control_sin_ruido.py  # no-noise and 1 % noise control
-python verifica.py           # model checks against known limits
+python gate2.py              # gate run, writes ../outputs/gate2_summary.txt
+python noiseless_control.py  # no-noise and 1 % noise control
+python verify.py             # model checks against known limits
 ```
 
-`puerta2.py` reads the stiffness table `outputs/tabla_g.npz` (5 kB, included). With the table present the gate run takes about 8 seconds. If the table is deleted, the script rebuilds it first, which takes about 10 to 15 minutes. `control_sin_ruido.py` imports `puerta2.py`, so it also reruns the gate. `control_sin_ruido.py` and `verifica.py` take about 1.5 minutes each. Fixed seeds; output labels are in Spanish ("ABANDONAR" means abandon).
+`gate2.py` reads the stiffness table `outputs/g_table.npz` (5 kB, included). With the table present the gate run takes about 8 seconds. If the table is deleted, the script rebuilds it first, which takes about 10 to 15 minutes. `noiseless_control.py` imports `gate2.py`, so it also reruns the gate. `noiseless_control.py` and `verify.py` take about 1.5 minutes each. Fixed seeds.

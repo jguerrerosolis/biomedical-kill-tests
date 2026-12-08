@@ -1,4 +1,0 @@
-líquido k 2e-11                  subcutáneo    6 mm: s = 1.08; relajación 300 s = 0.577/0.568
-líquido k 2e-11                  subcutáneo   12 mm: s = 1.09; relajación 300 s = 0.498/0.502
-grasa k 2e-13, viscosa tv 100 s  subcutáneo    6 mm: s = 0.94; relajación 300 s = 0.546/0.530
-grasa k 2e-13, viscosa tv 100 s  subcutáneo   12 mm: s = 0.90; relajación 300 s = 0.577/0.558

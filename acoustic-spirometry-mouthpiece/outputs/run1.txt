@@ -1,0 +1,28 @@
+C1  X_oral(300) = -1.50e+06 (stated -1.5e6)
+C1  X_leak(300, 10 mm2, 10 mm) = 2.26e+06 (stated +2.26e6)
+C1  Z_leak slit 10 mm2 at 300 Hz = 9.54e+05 +2.68e+06j
+C1  nominal open airway at 120 Hz: Re=1.49e+06 Im=+2.20e+05
+C1  nominal open airway at 300 Hz: Re=2.04e+06 Im=-2.85e+05
+C1  nominal open airway at 650 Hz: Re=8.05e+05 Im=-3.13e+05
+
+Median of Im(Z_in) at 120 Hz and phase per class
+  valid           Im=+9.00e+04  Re=8.33e+04  phase=+47°  |Z|dB(median)=101.7
+  leak2           Im=+8.96e+04  Re=8.47e+04  phase=+46°  |Z|dB(median)=101.7
+  leak5           Im=+8.77e+04  Re=8.29e+04  phase=+46°  |Z|dB(median)=101.6
+  leak10          Im=+8.51e+04  Re=7.43e+04  phase=+49°  |Z|dB(median)=101.0
+  leak20          Im=+8.59e+04  Re=6.13e+04  phase=+54°  |Z|dB(median)=100.4
+  closed          Im=+1.00e+05  Re=9.06e+04  phase=+47°  |Z|dB(median)=102.5
+  closed+leak10   Im=+9.25e+04  Re=7.77e+04  phase=+50°  |Z|dB(median)=101.6
+  fraction with Im(Z_in,120)>0: valid=1.00, leak2=1.00, leak5=1.00, leak10=1.00, leak20=1.00, closed=1.00, closed+leak10=1.00
+
+Separation (positive = reject, negative = valid)
+  C2 leak 10 mm2 vs valid                    AUC=0.682  sens@spec90=0.28  (best single feature AUC=0.628)
+     leak 5 mm2 vs valid                     AUC=0.556  sens@spec90=0.14  (best single feature AUC=0.541)
+     leak 20 mm2 vs valid                    AUC=0.773  sens@spec90=0.45  (best single feature AUC=0.720)
+     leak 2 mm2 vs valid                     AUC=0.515  sens@spec90=0.09  (best single feature AUC=0.518)
+  C3 closed glottis vs valid                 AUC=0.986  sens@spec90=0.98  (best single feature AUC=0.977)
+  C4 all rejects vs valid                    AUC=0.758  sens@spec90=0.49  (best single feature AUC=0.748)
+
+Phase features only (no gain), leak10 and closed:
+  leak10     AUC=0.587 sens@spec90=0.15
+  closed     AUC=0.977 sens@spec90=0.97

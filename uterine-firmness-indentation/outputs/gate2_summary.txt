@@ -1,0 +1,11 @@
+Noise 5 %, h 1-4 cm: multi-radius 46.1 % within ±30 % | single radius 23.8 %
+  multi-radius with h <= 2.5 cm: 56.4 % | h > 2.5 cm: 35.9 %
+  median relative error of E2 (multi-radius): 34 %
+  E2 2-8 kPa: multi-radius 71.6 % | single radius 47.1 %
+  E2 8-30 kPa: multi-radius 39.6 % | single radius 15.1 %
+  E2 30-80 kPa: multi-radius 20.3 % | single radius 4.2 %
+Noise 2 %, h 1-4 cm: multi-radius 66.1 %
+Literal decision: ABANDON
+Informative: noise 10 %: multi-radius 35.1 %
+Informative: h 4-6 cm, noise 5 %: multi-radius 30.2 %
+Informative: single-radius trend (2.5 cm), E2 halved: median change in K 39 % (P10 11 %, P90 69 %); with h > 3 cm median 26 %

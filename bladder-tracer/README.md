@@ -26,7 +26,7 @@ Informative: drift of the weight balance over 24 h (error of 1 to 3 % of through
 
 ## What was done
 
-`src/puerta2.py` simulates each scenario, adds noise and drift, and fits amplitude, b, mean time, delay and a linear baseline with `scipy.optimize.least_squares`, for n = 1 and n = 2 and three starting values, keeping the lowest residual. The noisy run used 500 scenarios instead of the 2,000 written in the gate, because of computing time (95 % CI about ±4.5 points).
+`src/gate2.py` simulates each scenario, adds noise and drift, and fits amplitude, b, mean time, delay and a linear baseline with `scipy.optimize.least_squares`, for n = 1 and n = 2 and three starting values, keeping the lowest residual. The noisy run used 500 scenarios instead of the 2,000 written in the gate, because of computing time (95 % CI about ±4.5 points).
 
 A noise-free check with 40 cases gave a median error of 0 mL, 92.5 % within the criterion at 30 min and 97.5 % at 60 min. The failures are very low flow with high short-circuit, where the tail lasts hours and looks like baseline drift inside the window.
 
@@ -65,8 +65,8 @@ No direct prior art for tracer-curve volume measurement during irrigation was fo
 
 ```
 pip install numpy scipy
-python src/puerta2.py 500 1    # noisy run used for the verdict
-python src/puerta2.py 40 0     # noise-free check, prints only
+python src/gate2.py 500 1    # noisy run used for the verdict
+python src/gate2.py 40 0     # noise-free check, prints only
 ```
 
-Arguments are N (default 2000) and noise on/off (default 1). The noisy run with N = 500 takes about 30 to 60 minutes and writes `outputs/puerta2_resumen.txt` (Spanish labels; "ABANDONAR" means abandon). The noise-free check with 40 cases takes about 3 to 4 minutes; its "SEGUIR" line only says the estimator recovers the volume without noise. Fixed seed.
+Arguments are N (default 2000) and noise on/off (default 1). The noisy run with N = 500 takes about 30 to 60 minutes and writes `outputs/gate2_summary.txt`. The noise-free check with 40 cases takes about 3 to 4 minutes; its "CONTINUE" line only says the estimator recovers the volume without noise. Fixed seed.

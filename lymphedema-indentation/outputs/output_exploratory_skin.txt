@@ -1,0 +1,4 @@
+soft skin (= subcutaneous), elastic          : s = 3.74; relaxation at 300 s = 0.239 / 0.213
+skin 5 kPa, elastic                          : s = 1.68; relaxation at 300 s = 0.097 / 0.118
+skin 30 kPa, elastic                         : s = 1.31; relaxation at 300 s = 0.158 / 0.169
+skin 30 kPa, viscoelastic (G1/G 1, tv 10 s)  : s = 1.22; relaxation at 300 s = 0.347 / 0.318

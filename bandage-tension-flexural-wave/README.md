@@ -26,12 +26,12 @@ The Laplace step (tension to pressure) is reported separately, since its error i
 
 ## What was done
 
-- `src/modelo.py`: plane-strain dispersion of the membrane on a Kelvin-Voigt layer over bone, with slip or bonded contact. Checked against the Rayleigh speed (0.9553 cs), the quasi-static limit 2Gk − ρω²/k and the fluid added mass ρ/k. The root agrees with the full field of a line force between receivers at 1 and 3 cm (median difference 0.2 to 0.3 %).
+- `src/model.py`: plane-strain dispersion of the membrane on a Kelvin-Voigt layer over bone, with slip or bonded contact. Checked against the Rayleigh speed (0.9553 cs), the quasi-static limit 2Gk − ρω²/k and the fluid added mass ρ/k. The root agrees with the full field of a line force between receivers at 1 and 3 cm (median difference 0.2 to 0.3 %).
 - Measurement band: below about 500 Hz the wave is under its cut-off over thin tissue or mixes with other modes over thick tissue; above 1.5 kHz tissue viscosity kills it. Frequencies 700, 1000 and 1400 Hz were fixed before any identifiability result.
-- `src/fase2_puerta.py`: brute-force global confusion. A table of 2,000,000 prior draws and 3,000 independent test cases. Ranges: pressure 20 to 60 mmHg, radius 3.5 to 6.5 cm, bandage mass 0.3 to 2 kg/m², bending stiffness 1e-7 to 1e-4 N·m, tissue shear modulus 2 to 40 kPa, viscosity 0.3 to 3 Pa·s, thickness over bone 2 to 40 mm, contact slip or bonded.
+- `src/phase2_gate.py`: brute-force global confusion. A table of 2,000,000 prior draws and 3,000 independent test cases. Ranges: pressure 20 to 60 mmHg, radius 3.5 to 6.5 cm, bandage mass 0.3 to 2 kg/m², bending stiffness 1e-7 to 1e-4 N·m, tissue shear modulus 2 to 40 kPa, viscosity 0.3 to 3 Pa·s, thickness over bone 2 to 40 mm, contact slip or bonded.
 - (B) is the exact posterior mean (noise-free table, Gaussian kernel equal to the noise, 3,000 nearest neighbours). (A) is T = (μ1·m̂ + μ0)·c² + b, least squares on the table, best of the three frequencies.
 - Deciding scenario, fixed before the run: known bandage kit (mass known to ±25 %, bending stiffness to ±50 %), 2 % velocity noise.
-- `src/fase2_exploratorio_atenuacion.py`: exploratory, written after the main run. Adds measured attenuation as an observable.
+- `src/phase2_exploratory_attenuation.py`: exploratory, written after the main run. Adds measured attenuation as an observable.
 
 ## Result
 
@@ -71,10 +71,10 @@ Python 3 with numpy and scipy. Run from this folder; outputs go to `outputs/`. F
 
 ```
 pip install numpy scipy
-python src/fase2_puerta.py 2000000 3000 definitiva
-python src/fase2_exploratorio_atenuacion.py > outputs/exploratorio_atenuacion.txt
+python src/phase2_gate.py 2000000 3000 final
+python src/phase2_exploratory_attenuation.py > outputs/exploratory_attenuation.txt
 ```
 
-`fase2_puerta.py` with these arguments took about 23 minutes (1402 s) on the original machine and writes `outputs/puerta_definitiva_resumen.txt` plus a `.npy` file that is not kept here. It was not rerun for this repository. `fase2_exploratorio_atenuacion.py` uses a 500,000-row table and takes about 7 minutes (410 s); it was rerun from this folder and matches the reference output exactly. No data are used.
+`phase2_gate.py` with these arguments took about 23 minutes (1402 s) on the original machine and writes `outputs/final_gate_summary.txt` plus a `.npy` file that is not kept here. It was not rerun for this repository. `phase2_exploratory_attenuation.py` uses a 500,000-row table and takes about 7 minutes (410 s); it was rerun from this folder and matches the reference output exactly. No data are used.
 
-Output labels are in Spanish: "vale en" = valid in, "pérdida mediana" = median loss, "sesgo" = bias, "kit" = known bandage kit, "nada" = mass and bending stiffness unknown, "deslizante"/"adherido" = slip/bonded contact. In the subgroup lines, G is printed in Pa and h in m despite the unit labels, and the A frequency and ESS columns are placeholders.
+Output labels: "kit" = known bandage kit, "none" = mass and bending stiffness unknown, "slip"/"bonded" = contact type. The reference outputs were printed in Spanish and translated afterwards; the numbers are unchanged. In the subgroup lines, G is printed in Pa and h in m despite the unit labels, and the A frequency and ESS columns are placeholders.

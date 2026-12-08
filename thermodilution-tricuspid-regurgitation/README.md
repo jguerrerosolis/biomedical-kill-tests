@@ -8,7 +8,7 @@ Patients with pulmonary hypertension and TR need a reliable measurement of cardi
 
 ## Kill criterion
 
-Written in the docstring of `src/modelo.py` before computing.
+Written in the docstring of `src/model.py` before computing.
 
 - P1 (mechanism, informative only): does the model reproduce the change in sign of the bias with flow reported by Heerdt?
 - P2 (the gate), in moderate or severe TR (r ≥ 0.3): continue if the corrected estimate is within ±10 % in at least 80 % of cases and improves on the monitor by at least 15 percentage points. Dies if the corrected estimate does not improve on the monitor by at least 5 points or falls below 60 %. Otherwise the script reports inconclusive.
@@ -52,7 +52,7 @@ The mean transit time equals V/Q even with internal recirculation, because all t
 Requires Python 3 with NumPy and SciPy (tested with Python 3.15, NumPy 2.5.5, SciPy 1.18.1). Run from this folder:
 
 ```
-python src/modelo.py
+python src/model.py
 ```
 
-It took under 2 minutes on a desktop PC (about 105 s with other scripts running in parallel) and prints progress every 25 cases. The reference output is `outputs/salida.txt`. Printed text is in Spanish.
+It took under 2 minutes on a desktop PC (about 105 s with other scripts running in parallel) and prints progress every 25 cases. The reference output is `outputs/output.txt`.

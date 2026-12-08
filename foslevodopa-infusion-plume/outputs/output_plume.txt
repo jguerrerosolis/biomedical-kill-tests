@@ -1,0 +1,16 @@
+Peak L (mg/mL): p5 1.4, median 14.8, p95 69.8
+Fraction with L > 10 mg/mL: 0.61
+  conversion 1-10 min: fraction > 10 = 0.99; median L 26.5
+  conversion 10-60 min: fraction > 10 = 0.64; median L 13.0
+  conversion 60-360 min: fraction > 10 = 0.09; median L 3.2
+  osmotic dilution 1-3: fraction > 10 = 0.78
+  osmotic dilution 3-6: fraction > 10 = 0.58
+  osmotic dilution 6-8.1: fraction > 10 = 0.47
+Interstitial volume with L > 10 (median, when it occurs): 0.156 mL; correlation with flow: 0.46
+Literal decision: CONTINUES
+global >5.8: 0.72
+1 10 >10: 0.99  >5.8: 1.0
+10 30 >10: 0.78  >5.8: 0.96
+30 60 >10: 0.41  >5.8: 0.69
+60 120 >10: 0.17  >5.8: 0.4
+120 360 >10: 0.04  >5.8: 0.12

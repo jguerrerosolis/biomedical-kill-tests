@@ -1,6 +1,0 @@
-EXPLORATORIO. 30 pacientes; ruido 1 %, modo relativo a la línea base.
-1. Depósito casi reabsorbido (punta dentro), n = 300:
-   distancia a la clase B más cercana: mediana 13.4, P5 1.2; falsa alarma (d < 3) en 15.0 %
-   distancia a los A' normales: mediana 40.7 (si es grande, se sale de lo que el detector llama normal)
-2. B4, bolsa nueva alrededor de la punta retirada, n = 300:
-   distancia a A': mediana 65.3, P5 8.5; separada (d > 3) en 98.7 %

@@ -1,0 +1,6 @@
+Local Bayesian bound on tip movement inside the depot (mm, 1 SD)
+Noise sqrt(2) x 1 % per observable; nuisance parameters with a prior from their range.
+fat, small depot: bound 1.29 mm (without nuisance 0.030 mm); dlog(sigma_a)/d(movement) = [-0.01  -0.37   0.304] per mm
+fat, large depot: bound 18.42 mm (without nuisance 0.836 mm); dlog(sigma_a)/d(movement) = [-0.009  0.008 -0.012] per mm
+muscle, small depot: bound 0.71 mm (without nuisance 0.038 mm); dlog(sigma_a)/d(movement) = [-0.019 -0.353  0.116] per mm
+muscle, large depot: bound 16.87 mm (without nuisance 1.188 mm); dlog(sigma_a)/d(movement) = [-0.006  0.004 -0.009] per mm

@@ -1,0 +1,9 @@
+Peak L: median 0.27 mg/mL, p95 2.84, max 12.5
+Fraction > 5.8 mg/mL: 0.011; > 10: 0.001
+  Km 0.3-3 mM: > 5.8 = 0.00; median L 0.11
+  Km 3-10 mM: > 5.8 = 0.00; median L 0.53
+  Km 10-30.1 mM: > 5.8 = 0.05; median L 1.37
+  tissue t½ 3-10 min: > 5.8 = 0.03
+  tissue t½ 10-30 min: > 5.8 = 0.00
+  tissue t½ 30-60.1 min: > 5.8 = 0.00
+Literal decision: DIES

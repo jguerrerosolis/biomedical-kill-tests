@@ -1,9 +1,0 @@
-L máx: mediana 0.27 mg/mL, p95 2.84, máx 12.5
-Fracción > 5,8 mg/mL: 0.011; > 10: 0.001
-  Km 0.3-3 mM: > 5,8 = 0.00; L mediana 0.11
-  Km 3-10 mM: > 5,8 = 0.00; L mediana 0.53
-  Km 10-30.1 mM: > 5,8 = 0.05; L mediana 1.37
-  t½ tejido 3-10 min: > 5,8 = 0.03
-  t½ tejido 10-30 min: > 5,8 = 0.00
-  t½ tejido 30-60.1 min: > 5,8 = 0.00
-Decisión literal: MUERE

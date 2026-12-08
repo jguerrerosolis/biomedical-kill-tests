@@ -26,7 +26,7 @@ Classes: valid (lips sealed, glottis open); leaks of 2, 5, 10 and 20 mm² with g
 
 ## What was done
 
-`src/modelo.py` runs C1 and the Monte Carlo (7 classes × 3000 draws). `src/variantes.py` is an unplanned exploratory run that moves the source and changes the flowmeter resistance (1000 draws per class).
+`src/model.py` runs C1 and the Monte Carlo (7 classes × 3000 draws). `src/variants.py` is an unplanned exploratory run that moves the source and changes the flowmeter resistance (1000 draws per class).
 
 ## Result
 
@@ -55,8 +55,8 @@ Cited in the original idea and not checked further, because the physics failed f
 ```
 pip install numpy
 cd src
-python modelo.py > ../outputs/corrida1.txt
-python variantes.py > ../outputs/corrida2_variantes.txt
+python model.py > ../outputs/run1.txt
+python variants.py > ../outputs/run2_variants.txt
 ```
 
-Impedances are in Pa·s/m³. `modelo.py` takes about 2 minutes and `variantes.py` about 1.5 minutes. Fixed seed (1); outputs match the reference files exactly. Labels in the output are in Spanish ("valido" = valid, "fuga" = leak, "cerrada" = closed glottis).
+Impedances are in Pa·s/m³. `model.py` takes about 2 minutes and `variants.py` about 1.5 minutes. Fixed seed (1); outputs match the reference files exactly. In the output labels, "leak" is a perioral leak and "closed" a closed glottis.

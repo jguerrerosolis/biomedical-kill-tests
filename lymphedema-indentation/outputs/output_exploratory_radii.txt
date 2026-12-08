@@ -1,0 +1,4 @@
+fluid k 2e-11                    subcutaneous    6 mm: s = 1.08; relaxation 300 s = 0.577/0.568
+fluid k 2e-11                    subcutaneous   12 mm: s = 1.09; relaxation 300 s = 0.498/0.502
+fat k 2e-13, viscous tv 100 s    subcutaneous    6 mm: s = 0.94; relaxation 300 s = 0.546/0.530
+fat k 2e-13, viscous tv 100 s    subcutaneous   12 mm: s = 0.90; relaxation 300 s = 0.577/0.558

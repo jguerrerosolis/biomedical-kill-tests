@@ -1,0 +1,29 @@
+Gate 2 (final): table 2000000, test 3000, FS = [700.0, 1000.0, 1400.0] Hz
+1. Measurability: some frequency with < 20 dB over 3 cm in 95.7 % (criterion >= 80 %)
+      200 Hz: valid in  67.4 %, median loss (converged cases)   3.1 dB
+      300 Hz: valid in  78.3 %, median loss (converged cases)   4.7 dB
+      500 Hz: valid in  87.3 %, median loss (converged cases)   7.5 dB
+      700 Hz: valid in  87.9 %, median loss (converged cases)   9.8 dB
+     1000 Hz: valid in  79.5 %, median loss (converged cases)  12.8 dB
+     1400 Hz: valid in  66.9 %, median loss (converged cases)  16.2 dB
+     2000 Hz: valid in  49.7 %, median loss (converged cases)  20.1 dB
+     5000 Hz: valid in  18.6 %, median loss (converged cases)  33.9 dB
+2. All three frequencies valid in 63.1 % of the test set and 63.0 % of the table (only those enter); 1377 s
+   kit, noise 2 %: n = 1892 | B |e|<=5 in  66.6 %, <=10 in  91.1 %, P95 =  12.0, bias +0.32, median ESS  2241 (P5   90) | A (1400 Hz) |e|<=5 in  55.5 %, P95 =  14.3 | P95B/P95A = 0.84
+   kit, noise 1 %: n = 1892 | B |e|<=5 in  68.4 %, <=10 in  93.6 %, P95 =  11.3, bias +0.45, median ESS  1310 (P5   14) | A (1400 Hz) |e|<=5 in  56.1 %, P95 =  14.1 | P95B/P95A = 0.80
+   kit, noise 5 %: n = 1892 | B |e|<=5 in  56.4 %, <=10 in  85.0 %, P95 =  14.6, bias -0.02, median ESS  2756 (P5  733) | A (1000 Hz) |e|<=5 in  45.2 %, P95 =  16.2 | P95B/P95A = 0.90
+   none, noise 2 %: n = 1892 | B |e|<=5 in  49.3 %, <=10 in  79.5 %, P95 =  16.8, bias -0.03, median ESS  2946 (P5  776) | A (1000 Hz) |e|<=5 in  42.8 %, P95 =  17.5 | P95B/P95A = 0.96
+   Subgroups (kit, 2 %):
+     G (kPa) < 10000: n = 1183 | B |e|<=5 in  73.6 %, <=10 in  95.4 %, P95 =   9.7, bias -0.74, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  61.2 %, P95 =  11.6 | P95B/P95A = 0.84
+     G (kPa) >= 10000: n = 709 | B |e|<=5 in  54.9 %, <=10 in  83.9 %, P95 =  14.8, bias +2.10, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  46.0 %, P95 =  19.1 | P95B/P95A = 0.77
+     η (Pa·s) < 1: n = 1315 | B |e|<=5 in  67.3 %, <=10 in  90.5 %, P95 =  12.3, bias +0.87, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  56.3 %, P95 =  15.3 | P95B/P95A = 0.81
+     η (Pa·s) >= 1: n = 577 | B |e|<=5 in  65.0 %, <=10 in  92.4 %, P95 =  11.2, bias -0.94, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  53.7 %, P95 =  13.1 | P95B/P95A = 0.86
+     h (mm) < 0.008: n = 821 | B |e|<=5 in  65.0 %, <=10 in  90.9 %, P95 =  11.8, bias -0.15, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  53.6 %, P95 =  14.5 | P95B/P95A = 0.81
+     h (mm) >= 0.008: n = 1071 | B |e|<=5 in  67.8 %, <=10 in  91.2 %, P95 =  12.1, bias +0.68, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  57.0 %, P95 =  13.7 | P95B/P95A = 0.88
+     m (kg/m²) < 0.8: n = 1016 | B |e|<=5 in  64.0 %, <=10 in  89.9 %, P95 =  12.2, bias +0.78, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  56.6 %, P95 =  15.6 | P95B/P95A = 0.78
+     m (kg/m²) >= 0.8: n = 876 | B |e|<=5 in  69.6 %, <=10 in  92.5 %, P95 =  11.3, bias -0.21, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  54.2 %, P95 =  13.2 | P95B/P95A = 0.86
+     P (mmHg) < 40: n = 729 | B |e|<=5 in  75.0 %, <=10 in  92.9 %, P95 =  12.0, bias +1.86, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  60.4 %, P95 =  14.4 | P95B/P95A = 0.83
+     P (mmHg) >= 40: n = 1163 | B |e|<=5 in  61.3 %, <=10 in  89.9 %, P95 =  11.9, bias -0.65, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  52.5 %, P95 =  14.3 | P95B/P95A = 0.84
+     slip: n = 1048 | B |e|<=5 in  63.6 %, <=10 in  88.5 %, P95 =  13.5, bias +2.40, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  51.1 %, P95 =  17.2 | P95B/P95A = 0.79
+     bonded: n = 844 | B |e|<=5 in  70.3 %, <=10 in  94.2 %, P95 =  10.3, bias -2.27, median ESS     1 (P5    1) | A (0 Hz) |e|<=5 in  60.9 %, P95 =  11.3 | P95B/P95A = 0.92
+Total time 1402 s

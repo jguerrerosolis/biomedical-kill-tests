@@ -24,10 +24,10 @@ Added after the prior-art search, before the definitive run: a mandatory compara
 
 ## What was done
 
-- `src/modelo.py`: axisymmetric finite-volume solver, about 120,000 cells with a 10 µm step next to the catheter. Rings 0.5 mm wide at 1, 2.5, 5 and 10 mm from the tip of a 0.9 mm catheter.
-- `src/verificacion.py`: point source against the analytical solution, homogeneous medium returns the exact conductivity (error < 0.01 %), mesh convergence 0.03 to 0.84 %.
-- `src/fase2_identificabilidad.py`: 60 simulated patients (fat or muscle; depot as a sheet crossed by the catheter, "disk", or along it, "spin"). Per patient, 40 A' states (sheath 0 to 200 µm and 0.05 to 1.5 S/m, depot size ±40 %, fluid conductivity ±10 %, movement ±1 mm) and 10 states per B class. Distance from each B to the nearest A' of the same patient. The observable is asinh(ρa/2ρ0), because the dipole-dipole configuration can give negative apparent resistivity.
-- The same test with the equally spaced layout; a local Bayesian Cramér-Rao bound for tip movement inside the depot (`src/fase2_cota.py`); a list of the confused withdrawals (`src/fase2_fallos.py`); exploratory hard cases (`src/fase2_exploratorio.py`).
+- `src/model.py`: axisymmetric finite-volume solver, about 120,000 cells with a 10 µm step next to the catheter. Rings 0.5 mm wide at 1, 2.5, 5 and 10 mm from the tip of a 0.9 mm catheter.
+- `src/verification.py`: point source against the analytical solution, homogeneous medium returns the exact conductivity (error < 0.01 %), mesh convergence 0.03 to 0.84 %.
+- `src/phase2_identifiability.py`: 60 simulated patients (fat or muscle; depot as a sheet crossed by the catheter, "disk", or along it, "spin"). Per patient, 40 A' states (sheath 0 to 200 µm and 0.05 to 1.5 S/m, depot size ±40 %, fluid conductivity ±10 %, movement ±1 mm) and 10 states per B class. Distance from each B to the nearest A' of the same patient. The observable is asinh(ρa/2ρ0), because the dipole-dipole configuration can give negative apparent resistivity.
+- The same test with the equally spaced layout; a local Bayesian Cramér-Rao bound for tip movement inside the depot (`src/phase2_bound.py`); a list of the confused withdrawals (`src/phase2_failures.py`); exploratory hard cases (`src/phase2_exploratory.py`).
 
 ## Result
 
@@ -67,16 +67,16 @@ Python 3 with numpy and scipy. Run from this folder; outputs go to `outputs/`.
 
 ```
 pip install numpy scipy
-python src/verificacion.py
-python src/fase2_cota.py
-python src/fase2_identificabilidad.py 60 40 10 principal
-python src/fase2_identificabilidad.py 60 40 10 equiespaciado -1,-4,-7,-10
-python src/fase2_fallos.py
-python src/fase2_exploratorio.py
+python src/verification.py
+python src/phase2_bound.py
+python src/phase2_identifiability.py 60 40 10 main
+python src/phase2_identifiability.py 60 40 10 equal_spacing -1,-4,-7,-10
+python src/phase2_failures.py
+python src/phase2_exploratory.py
 ```
 
-Arguments are patients, A' states, states per B class, tag and optional ring layout (mm). The two confusion runs use 6 processes and took about 18 minutes each (1082 s and 1076 s) on the original machine; they were not rerun here. `fase2_fallos.py` needs the `.npy` file written by the principal run, which is not kept here. `verificacion.py` takes about 25 s, `fase2_cota.py` about 50 s and `fase2_exploratorio.py` about 13 minutes (6 processes, measured while another job was running); these three were rerun from this folder and `verificacion.py` and `fase2_exploratorio.py` match the reference outputs (apart from the timing line). No data are used.
+Arguments are patients, A' states, states per B class, tag and optional ring layout (mm). The two confusion runs use 6 processes and took about 18 minutes each (1082 s and 1076 s) on the original machine; they were not rerun here. `phase2_failures.py` needs the `.npy` file written by the main run, which is not kept here. `verification.py` takes about 25 s, `phase2_bound.py` about 50 s and `phase2_exploratory.py` about 13 minutes (6 processes, measured while another job was running); these three were rerun from this folder and `verification.py` and `phase2_exploratory.py` match the reference outputs (apart from the timing line). No data are used.
 
-`outputs/cota.txt` is regenerated from the current code. The original project file gave 1.04 and 0.67 mm for the small-depot cases because it was computed before the sheath conductivity range was widened to 0.05 to 1.5 S/m; the current code gives 1.29 and 0.71 mm. The large-depot bounds (18.42 and 16.87 mm) are unchanged.
+`outputs/bound.txt` is regenerated from the current code. The original project file gave 1.04 and 0.67 mm for the small-depot cases because it was computed before the sheath conductivity range was widened to 0.05 to 1.5 S/m; the current code gives 1.29 and 0.71 mm. The large-depot bounds (18.42 and 16.87 mm) are unchanged.
 
-The docstring of `fase2_identificabilidad.py` mentions a refinement script (`fase2_refinado.py`) that was never written, so the minimum distances are sampled and the separation fractions are an upper bound. Output labels are in Spanish: "relativo"/"absoluto" = baseline-relative/absolute, "grasa"/"músculo" = fat/muscle, "depósito" = depot, "vaina" = sheath.
+The docstring of `phase2_identifiability.py` mentions a refinement script (`phase2_refinement.py`) that was never written, so the minimum distances are sampled and the separation fractions are an upper bound. In the output, "relative" means baseline-relative.
